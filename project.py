@@ -4,7 +4,7 @@ class Database:
     def __init__(self):
         self.con = mysql.connector.connect(
             user='root',
-            password='Password@5996',
+            password=' ',
             database='pdbc_banking_project',
             host='localhost' )
         self.crsr = self.con.cursor()
